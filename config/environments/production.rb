@@ -57,8 +57,8 @@ Rails.application.configure do
     config.cache_store = :memory_store
   end
 
-  # Replace the default in-process and non-durable queuing backend for Active Job.
-  config.active_job.queue_adapter = :solid_queue
+  # archived app: no worker process, jobs run on an in-process thread pool and are not persisted
+  config.active_job.queue_adapter = :async
 
   # Ignore bad email addresses and do not raise email delivery errors.
   # Set this to true and configure the email server for immediate delivery to raise delivery errors.
