@@ -36,9 +36,6 @@ gem "solid_queue"
 # gem "ahoy_captain", git: "https://github.com/johnmcdowall/ahoy_captain.git", branch: "fix_importmaps"
 gem "geocoder"
 
-# Dashboard for solidqueue
-gem "mission_control-jobs"
-
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
