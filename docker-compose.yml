@@ -18,7 +18,7 @@ services:
       - db
 
   db:
-    image: postgres:16
+    image: dhi.io/postgres:18
     volumes:
       - harbor_postgres_data:/var/lib/postgresql/data
     environment:
